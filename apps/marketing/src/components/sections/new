@@ -1,0 +1,45 @@
+import React, { useState } from "react";
+
+const initialFoods = [
+  {
+    id: 1,
+    class: "food",
+    name: `${String.fromCodePoint(0x1f353)} Strawberry`
+  },
+  {
+    id: 2,
+    class: "food",
+    name: `${String.fromCodePoint(0x1f355)} Pizza`
+  },
+  {
+    id: 3,
+    class: "food",
+    name: `${String.fromCodePoint(0x1f34f)} Apple`
+  }
+];
+
+function FoodList() {
+  const [foodItems, setFoodItems] = useState(initialFoods);
+    /**  
+  / 1. Please render all items inside foods as a list into the DOM.
+  / 2. If a user clicks on an item in that list it should be removed.
+  **/
+
+  const removeItem = (id: number) => {
+    console.log(id);
+    const newArr = foodItems.filter((item) => item.id !== id);
+    setFoodItems(newArr);
+  }
+
+  return (
+    <div>
+      <ul>
+        {foodItems.map((item) => (
+            <li className={item.class} key={item.id}><button onClick={() => removeItem(item.id)}>{item.name}</button></li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export default FoodList;

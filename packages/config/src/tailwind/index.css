@@ -1,0 +1,7 @@
+/* packages/config/src/tailwind/index.css */
+/* Main entry point for shared Tailwind styles */
+/* Import this in your app's main CSS file after @import "tailwindcss" */
+
+@import "./theme.css";
+@import "./base.css";
+@import "./animations.css";

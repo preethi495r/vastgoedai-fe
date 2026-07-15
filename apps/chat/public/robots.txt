@@ -1,0 +1,8 @@
+# vastgoedai robots.txt
+# https://vastgoedai.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://vastgoedai.com/sitemap.xml

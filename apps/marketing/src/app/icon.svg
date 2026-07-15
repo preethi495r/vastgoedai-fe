@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#e1ded4"/>
+  <!-- "h" extracted from vastgoedai logo, centered and scaled -->
+  <g transform="translate(165, 50) scale(5.5)">
+    <path fill="#ff9b20" d="m10.257 8.29l0 18.641l0.234 0q1.563 -2.672 4.422 -4.313q2.86 -1.64 6.11 -1.64q6.828 0 9.921 3.484q3.11 3.484 3.11 10.906l0 22.406l-9.86 0l0 -20.547q0 -4.203 -1.437 -6.343q-1.438 -2.157 -4.86 -2.157q-4.093 0 -5.875 2.438q-1.765 2.437 -1.765 7.484l0 19.125l-9.828 0l0 -49.484l9.828 0z" fill-rule="nonzero"/>
+  </g>
+</svg>

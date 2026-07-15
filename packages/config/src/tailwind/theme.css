@@ -1,0 +1,72 @@
+/* packages/config/src/tailwind/theme.css */
+/* Shared Tailwind v4 theme configuration */
+
+@theme {
+  /* Color Palette - Base colors */
+  --color-taupe-50: #fbfbf9;
+  --color-taupe-100: #f7f6f2;
+  --color-taupe-200: #eeece3;
+  --color-brown-light: #eeece3;
+  --color-brown-dark: #463f3c;
+  --color-black: #292a2d;
+  --color-grey-700: #5a5a5a;
+  --color-blue-700: #5c8b9e;
+
+  /* Semantic background colors */
+  --color-background: #fbfbf9;
+  --color-background-banner: #e1ded4;
+  --color-background-white: #ffffff;
+  --color-background-dark: #463f3c;
+  --color-background-alt: #eeece3;
+
+  /* Semantic foreground colors */
+  --color-foreground: #292a2d;
+  --color-foreground-secondary: #5a5a5a;
+  --color-foreground-light: #ffffff;
+  --color-foreground-muted: #787068;
+
+  /* Accent colors */
+  --color-accent-blue: #5c8b9e;
+  --color-accent-blue-dark: #024cbb;
+  --color-accent-orange: #ff9b20;
+  --color-accent-light-gray: #f7f6f2;
+
+  /* Border colors */
+  --color-border: #eeece3;
+  --color-border-dark: #292a2d;
+  --color-border-light: #eeece3;
+
+  /* Primary colors */
+  --color-primary: #292a2d;
+  --color-primary-foreground: #ffffff;
+
+  /* Font families */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', helvetica, arial, sans-serif;
+
+  /* Font sizes - base (mobile) values */
+  --text-hero: 2rem;
+  --text-hero--line-height: 1.4;
+  --text-hero--font-weight: 400;
+
+  /* Section heading sizes */
+  --text-h1: 2rem;
+  --text-h1--line-height: 1.2;
+  --text-h2: 1.75rem;
+  --text-h2--line-height: 1.25;
+  --text-h3: 1.5rem;
+  --text-h3--line-height: 1.3;
+}
+
+/* Responsive hero font size */
+@media (min-width: 768px) {
+  :root {
+    --text-hero: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --text-hero: 3rem;
+  }
+}
